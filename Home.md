@@ -1,5 +1,5 @@
 ##IRC: #ozone-wayland
-------WORK IN PROGRESS------
+
 ## Developers
 Instructions to set up development environment can be found in ReadMe file.
 
@@ -9,13 +9,6 @@ Get familiar with Git Hub and open an account. Useful pages:
    2. https://help.github.com/articles/fork-a-repo
 
 Fork Ozone-Wayland as you're working master branch. We use GitHub's Pull Request mechanism to accept changes.
-
-**Create Issue**:
-  1. Start a [new issue](https://github.com/otcshare/ozone-wayland/issues).
-  2. [Find an OWNER](http://dev.chromium.org/developers/owners-files) and discuss whether the issue 
-     is valid.
-
-     All project members are available on #ozone-wayland irc channel.
 
 **Coding Style**:
   1. [Coding style is the same as chromium] (http://www.chromium.org/developers/coding-style)
@@ -30,9 +23,13 @@ Fork Ozone-Wayland as you're working master branch. We use GitHub's Pull Request
 TODO
 
 **Submitting Pull Requests**:
-  1. Branch your repository, work on solution.
-  2. When ready for review, in your browser go to your newly created branch of your Git-Hub repository and  click pull request. This will automatically reference ozone-wayland master branch to land your pull request.
-  3. Get review from an OWNER, meaning an explicit **LGTM** and wait for owners to manage the merge.
+  1. Start a [new issue](https://github.com/otcshare/ozone-wayland/issues).
+  2. [Find an OWNER](http://dev.chromium.org/developers/owners-files) and discuss whether the issue 
+     is valid.
+  3. Branch your repository, work on solution.
+  4. When ready for review, in your browser go to your newly created branch of your Git-Hub repository and  click pull request. This will automatically reference ozone-wayland master branch to land your pull request.
+  5. Get review from an OWNER, meaning an explicit **LGTM** and wait for owners to manage the merge.  
+     All project members are available on #ozone-wayland irc channel.
 
 ## Owners
   1. Unless critical fix, nothing should go into master branch without review from **one** other OWNER.
@@ -42,6 +39,10 @@ TODO
   4. Guarantee integrity of whole project together with other owners.
 
 **Landing Pull Requests**:  
+
+TODO
+
+**Rebasing process**:
 
 TODO
 
