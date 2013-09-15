@@ -25,14 +25,12 @@ TODO
 **Submitting Pull Requests**:
   1. Start a [new issue](https://github.com/otcshare/ozone-wayland/issues).
   2. [Find an OWNER](http://dev.chromium.org/developers/owners-files) and discuss whether the issue 
-     is valid.
+     is valid. Ping us on IRC.
   3. Branch repository, work on solution.
   4. When ready for review, advertise the branch to other project members.
   5. Get review from an OWNER, meaning an explicit **LGTM**.
   6. It's quite common that initial solution is changed during review process. Separate final solution
      to semantically related commits and send pull request. Wait for owner to manage the merge.
-
-     All project members are available on #ozone-wayland irc channel.
 
 ## Owners
   1. Unless critical fix, nothing should go into master branch without review from **one** other OWNER.
