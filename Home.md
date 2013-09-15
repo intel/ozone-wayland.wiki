@@ -3,7 +3,7 @@ We are on IRC: #ozone-wayland
 ## Developers
 Instructions to set up development environment can be found in ReadMe file.
 
-Get familiar with Git Hub and open an account. Useful pages:
+Get familiar with Git Hub. Useful pages:
 
    1. https://help.github.com/articles/set-up-git
    2. https://help.github.com/articles/fork-a-repo
@@ -29,8 +29,8 @@ TODO
   3. Branch repository, work on solution.
   4. When ready for review, advertise the branch to other project members.
   5. Get review from an OWNER, meaning an explicit **LGTM**.
-  6. It's quite common that initial solution changed during review process. Separate final solution
-     to several semantically related commits and send pull request. Wait for owner to manage the merge.
+  6. It's quite common that initial solution is changed during review process. Separate final solution
+     to semantically related commits and send pull request. Wait for owner to manage the merge.
 
      All project members are available on #ozone-wayland irc channel.
 
