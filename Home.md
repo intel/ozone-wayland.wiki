@@ -1,4 +1,4 @@
-We are on IRC: #ozone-wayland
+We are on IRC(freenode): #ozone-wayland
 
 ## Developers
 Instructions to set up development environment can be found in ReadMe file.
