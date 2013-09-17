@@ -1,7 +1,7 @@
 We are on IRC(freenode): #ozone-wayland
 
 ## Developers
-Instructions to set up development environment can be found in ReadMe file.
+Instructions to set up the development environment can be found in the README file from the project.
 
 Get familiar with Git Hub. Useful pages:
 
