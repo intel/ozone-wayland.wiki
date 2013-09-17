@@ -1,0 +1,28 @@
+Instructions to set up the development environment can be found in the [README](https://github.com/otcshare/ozone-wayland/blob/master/README.md) file from the project. All the development happens in IRC freenode.net, #ozone-wayland and github's [issue](https://github.com/otcshare/ozone-wayland/issues) tracker.
+
+## Developers
+**Submitting pull requests**:
+  1. Start a [new issue](https://github.com/otcshare/ozone-wayland/issues).
+  2. [Find an OWNER](http://dev.chromium.org/developers/owners-files) and discuss whether the issue 
+     is valid.
+  3. Branch repository, work on solution.
+  4. When ready for review, advertise the branch to other project members.
+  5. Get review from an OWNER, meaning an explicit **LGTM**.
+  6. It's quite common that the initial solution is changed during review process. Separate final solution
+     to semantically related commits and send a pull request. Wait for owner to manage the merge.
+
+**Coding style**:
+  1. Coding style is the same as [Chromium's](http://www.chromium.org/developers/coding-style).
+
+**Commit message**:  
+  1. First line should be a summary not exceeding 72 characters.
+  2. Second line should be a blank line.
+  3. Then an explanatory text.
+
+
+## Owners
+  1. Unless critical fix, nothing should go into master branch without review from **one** other OWNER.
+  2. Ensure that latest code always builds.
+  3. Ensure changes don't introduce any new regression and merge pull requests. (hopefully, we are able to
+     soon run chromium tests. This should reduce the burden.)
+  4. Guarantee integrity of whole project together with other owners.
