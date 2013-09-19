@@ -1,8 +1,8 @@
-Instructions to set up the development environment can be found in the [README](https://github.com/otcshare/ozone-wayland/blob/master/README.md) file from the project. All the development happens in IRC freenode.net, #ozone-wayland and github's [issue](https://github.com/otcshare/ozone-wayland/issues) tracker.
+Instructions to set up the development environment can be found in the [README](https://github.com/01org/ozone-wayland/blob/master/README.md) file from the project. All the development happens in IRC freenode.net, #ozone-wayland and github's [issue](https://github.com/01org/ozone-wayland/issues) tracker.
 
 ## Developers
 **Submitting pull requests**:
-  1. Start a [new issue](https://github.com/otcshare/ozone-wayland/issues).
+  1. Start a [new issue](https://github.com/01org/ozone-wayland/issues).
   2. [Find an OWNER](http://dev.chromium.org/developers/owners-files) and discuss whether the issue 
      is valid.
   3. Branch repository, work on solution.
