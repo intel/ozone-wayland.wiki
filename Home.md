@@ -7,7 +7,7 @@ Instructions to set up the development environment can be found in the [README](
      is valid.
   3. Branch repository, work on solution.
   4. When ready for review, advertise the branch to other project members.
-  5. Get review from an OWNER, meaning an explicit **LGTM**.
+  5. Get review from an OWNER, meaning an explicit **LGTM**. If this is your first contribution, please add yourself to [AUTHORS](https://github.com/01org/ozone-wayland/blob/master/AUTHORS) list.
   6. It's quite common that the initial solution is changed during review process. Separate final solution
      to semantically related commits and send a pull request. Wait for owner to manage the merge.
 
