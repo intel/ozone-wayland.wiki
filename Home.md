@@ -8,7 +8,7 @@ The information next explains how developers and owners can help each other to c
   2. [Find an OWNER](http://dev.chromium.org/developers/owners-files) and discuss whether the issue 
      is valid.
   3. Branch repository, work on solution.
-  4. When ready for review, advertise the branch to other project members. You can either ping us on IRC and point to the branch or use [@ownername](https://github.com/blog/821) and git hub would send an automatic notification to the person.
+  4. When ready for review, add link to your branch in the comments section of issue created in step1.
   5. Get review from an OWNER, meaning an explicit **LGTM**. If this is your first contribution, please add your name to [AUTHORS](https://github.com/01org/ozone-wayland/blob/master/AUTHORS) list.
   6. It's quite common that the initial solution is changed during review process. Separate final solution
      to semantically related commits and send a pull request. Wait for owner to manage the merge.
