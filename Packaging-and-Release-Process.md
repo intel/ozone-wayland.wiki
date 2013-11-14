@@ -1,0 +1,9 @@
+Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wayland browser. Instead, we believe it is easier for distributions maintain their own build of Chromium Wayland, based on their toolchain and package its build. Ozone-Wayland is committed though to make the life easier of all serious Linux distributions that want to create these packages.
+
+# Binary releases
+
+https://01.org/ozone-wayland/downloads
+
+# Source code tarball
+
+TODO
