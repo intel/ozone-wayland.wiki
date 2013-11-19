@@ -1,4 +1,3 @@
-
 The information next explains how developers and owners can help each other to contribute for the Ozone-Wayland. In general, the contribution process follows the [Chromium guidelines](http://dev.chromium.org/developers/contributing-code) (with the exception that we don't have the gcl or git-cl tools). 
 
 ## Developers
