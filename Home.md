@@ -1,7 +1,7 @@
 * [Packaging and Release Process]( https://github.com/01org/ozone-wayland/wiki/Packaging-and-Release-Process)
 
 Instructions to set up the development environment can be found in the [README](https://github.com/01org/ozone-wayland/blob/master/README.md) file from the project. All the development happens in IRC freenode.net, #ozone-wayland and github's [issue](https://github.com/01org/ozone-wayland/issues) tracker.
-We blog [here] (https://01.org/group/359/blogs).
+We blog [here] (https://01.org/ozone-wayland/blogs).
 
 The information next explains how developers and owners can help each other to contribute for the Ozone-Wayland. In general, the contribution process follows the [Chromium guidelines](http://dev.chromium.org/developers/contributing-code) (with the exception that we don't have the gcl or git-cl tools). 
 
