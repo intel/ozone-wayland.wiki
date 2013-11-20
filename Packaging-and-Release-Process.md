@@ -10,4 +10,4 @@ https://01.org/ozone-wayland/downloads
 
 ## Source code tarball
 
-TODO: The idea is that every time there's a binary release, we also extract a tarball of the source code so distribution packagers can pick and improve it based on their own need. We'll be updating this section in the next releases accordingly.
+TODO: We are currently discussing this and will update things here eventually. 
