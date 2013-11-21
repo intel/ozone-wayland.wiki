@@ -4,11 +4,13 @@
 
 Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wayland Browser. Instead, we believe it is easier for distributions maintain their own build of Chromium Wayland, based on their toolchain and package its build. Ozone-Wayland is committed though to make the life easier of all serious Linux distributions that want to create these packages.
 
-## Browser Source-Code tarball Releases
+## source-code releases
+
+* TODO: coming soon.
 
 # For Ozone-Wayland developers
 
-## Browser Binary tarball Releases
+## binary releases
 
 *  Release date 11.11.2013; Chromium version 32.0.1700.0; [release information](https://01.org/ozone-wayland/downloads/2013/chromium-browser-wayland-preview-developers-only)
 
