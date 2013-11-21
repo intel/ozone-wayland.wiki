@@ -1,21 +1,20 @@
-**DISCLAIMER: This page is only meant for developers wanting to create packages out of Chromium various targets using Ozone-Wayland**
+**DISCLAIMER: This page is meant for developers only**
 
 # For distribution packagers
 
-## Chromium Browser Releases
-
 Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wayland Browser. Instead, we believe it is easier for distributions maintain their own build of Chromium Wayland, based on their toolchain and package its build. Ozone-Wayland is committed though to make the life easier of all serious Linux distributions that want to create these packages.
 
-### Releases
+## Browser Source-Code tarball Releases
+
+# For Ozone-Wayland developers
+
+## Browser Binary tarball Releases
 
 *  Release date 11.11.2013; Chromium version 32.0.1700.0; [release information](https://01.org/ozone-wayland/downloads/2013/chromium-browser-wayland-preview-developers-only)
 
   Chromium Browser Wayland for Ubuntu 12.04 x86_64, [binary tarball](https://01.org/sites/default/files/downloads/chromium-wayland_ubuntu-12.04-x86-64_32.0.1700.0.tar.gz)
 
   Chromium Browser Wayland for Fedora 19 x86_64, [binary tarball](https://01.org/sites/default/files/downloads/chromium-wayland_fedora-19-x86_64-32.0.1700.0.tar.gz)
-
-
-# For Ozone-Wayland developers
 
 ## Rolling a new Chromium Browser release
 
@@ -26,11 +25,11 @@ One need to follow these steps for rolling a new release:
 
 2. release the binaries
 
-  Ideally release them for a few Linux distributions. There's [a simple hack](https://github.com/01org/ozone-wayland/blob/master/tools/export-chromium-browser-binary.txt) for doing these binary releases.
+  Ideally release them for a few Linux distributions although **this is not meant for the distribution itself** but only for developers' hacking. There's [a simple hack](https://github.com/01org/ozone-wayland/blob/master/tools/export-chromium-browser-binary.txt) for doing these binary releases.
 
 3. create source code tarball
 
-  From now on, every binary release will come together with a source code tarball of Chromium + Ozone-Wayland, so distro packagers can use that for enhancing the releases with their own needs.
+  From now on, every binary release will come together with a source code tarball of Chromium + Ozone-Wayland, so **distro packagers can use that** for enhancing the releases with their own needs.
 
 4. tag Ozone-Wayland
   Tag ozone-wayland repository using:
