@@ -8,6 +8,9 @@ Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wa
 
 https://01.org/ozone-wayland/downloads
 
+there's [a simple hack](https://github.com/01org/ozone-wayland/blob/master/tools/export-chromium-browser-binary.txt) for doing these binary releases.
+
+
 ## Source code tarball
 
 TODO: We are currently discussing this and will update things here eventually. 
