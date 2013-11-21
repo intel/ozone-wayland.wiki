@@ -6,8 +6,6 @@
   * [binary releases](#header21)
   * [rolling a new Chromium Browser release](#header22)
 
-
-
 <a name="header1"/>
 # For Distribution Packagers
 
@@ -31,7 +29,7 @@ Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wa
 <a name="header21"/>
 ## binary releases
 
-**this is not meant for the distribution itself** but only for developers' hacking.
+Note that **this is not meant for the distribution itself** but only for developers hacking on it.
 
 *  Release date 11.11.2013; Chromium version 32.0.1700.0; [release information](https://01.org/ozone-wayland/downloads/2013/chromium-browser-wayland-preview-developers-only)
 
