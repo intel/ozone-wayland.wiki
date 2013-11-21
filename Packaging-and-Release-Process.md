@@ -31,6 +31,8 @@ Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wa
 <a name="header21"/>
 ## binary releases
 
+**this is not meant for the distribution itself** but only for developers' hacking.
+
 *  Release date 11.11.2013; Chromium version 32.0.1700.0; [release information](https://01.org/ozone-wayland/downloads/2013/chromium-browser-wayland-preview-developers-only)
 
   Chromium Browser Wayland for Ubuntu 12.04 x86_64, [binary tarball](https://01.org/sites/default/files/downloads/chromium-wayland_ubuntu-12.04-x86-64_32.0.1700.0.tar.gz)
@@ -47,7 +49,7 @@ One need to follow these steps for rolling a new release:
 
 2. release the binaries
 
-  Ideally release them for a few Linux distributions although **this is not meant for the distribution itself** but only for developers' hacking. There's [a simple hack](https://github.com/01org/ozone-wayland/blob/master/tools/export-chromium-browser-binary.txt) for doing these binary releases, where it shows how to create a tarball from the build directory that excludes a few files.
+  Ideally release them for a few Linux distributions. There's [a simple hack](https://github.com/01org/ozone-wayland/blob/master/tools/export-chromium-browser-binary.txt) for doing these binary releases, where it shows how to create a tarball from the build directory that excludes a few files.
 
 3. create source code tarball
 
