@@ -1,6 +1,11 @@
 **DISCLAIMER: This page is meant for developers only**
 
-# For distribution packagers
+##### Table of Contents  
+[For Distribution Packagers](#header1)  
+[For Ozone-Wayland Developers](#header2)  
+
+<a name="header1"/>
+# For Distribution Packagers
 
 Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wayland Browser. Instead, we believe it is easier for distributions maintain their own build of Chromium Wayland, based on their toolchain and package its build. Ozone-Wayland is committed though to make the life easier of all serious Linux distributions that want to create these packages.
 
@@ -8,7 +13,14 @@ Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wa
 
 * TODO: coming soon.
 
-# For Ozone-Wayland developers
+## FAQ
+
+* Google releases a new Chromium stable release for Linux, let's say 32.0.1234.56. I, as a packager, download it and prepare to package it for my distro. What other steps do I need to add to my workflow to have Wayland support?
+
+  TODO.
+
+<a name="header2"/>
+# For Ozone-Wayland Developers
 
 ## binary releases
 
@@ -18,7 +30,7 @@ Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wa
 
   Chromium Browser Wayland for Fedora 19 x86_64, [binary tarball](https://01.org/sites/default/files/downloads/chromium-wayland_fedora-19-x86_64-32.0.1700.0.tar.gz)
 
-## Rolling a new Chromium Browser release
+## rolling a new Chromium Browser release
 
 One need to follow these steps for rolling a new release:
 
@@ -27,7 +39,7 @@ One need to follow these steps for rolling a new release:
 
 2. release the binaries
 
-  Ideally release them for a few Linux distributions although **this is not meant for the distribution itself** but only for developers' hacking. There's [a simple hack](https://github.com/01org/ozone-wayland/blob/master/tools/export-chromium-browser-binary.txt) for doing these binary releases.
+  Ideally release them for a few Linux distributions although **this is not meant for the distribution itself** but only for developers' hacking. There's [a simple hack](https://github.com/01org/ozone-wayland/blob/master/tools/export-chromium-browser-binary.txt) for doing these binary releases, where it shows how to create a tarball from the build directory that excludes a few files.
 
 3. create source code tarball
 
