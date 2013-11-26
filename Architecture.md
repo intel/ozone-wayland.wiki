@@ -6,7 +6,7 @@
 <a name="overview"/>
 ### Overview
 
-TODO: architecture overview.
+TODO(vignatti): draw diagrams to show the architecture overview.
 
 <a name="ozone"/>
 ### Chromium Ozone
@@ -22,6 +22,10 @@ Worth to mention also that when Aura is used, there's no need for graphics toolk
 ### Multi-process architecture
 
 TODO(kalyan): talk about multi-processed nature of Chromium and how oz-wl deals with it specially regarding Wayland's wl_surface that is not able to be shared among process and decision of not using the mini Wayland compositor approach to solve it.
+
+### Input handling
+
+TODO(etrunko): describe the overview functioning.
 
 ### 
 
