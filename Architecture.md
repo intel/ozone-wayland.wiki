@@ -19,12 +19,18 @@ Before when using Aura on Linux, all the native windowing system code (X11) was 
 
 Worth to mention also that when Aura is used, there's no need for graphics toolkits, such as GTK+, EFL etc.
 
+### Multi-process architecture
+
+TODO(kalyan): talk about multi-processed nature of Chromium and how oz-wl deals with it specially regarding Wayland's wl_surface that is not able to be shared among process and decision of not using the mini Wayland compositor approach to solve it.
+
+### 
+
 <a name="running"/>
 ### Running path
 
 <a name="initialization"/>
 #### Initialization
 
-TODO: single process and multi-process using IPC
+TODO(vignatti): single process and multi-process using IPC
 
 ### 
