@@ -1,7 +1,14 @@
+* [Overview](#overview)
+* [Chromium Ozone](#ozone)
+* [Running path](#running)
+  * [Initialization](#initialization)
+
+<a name="overview"/>
 ### Overview
 
 TODO: architecture overview.
 
+<a name="ozone"/>
 ### Chromium Ozone
 
 Ozone is a set of classes in Chromium for abstracting different window systems on Linux. It provides abstraction for the construction of accelerated surfaces underlying Aura UI framework, input devices assignment and event handling.
@@ -12,8 +19,10 @@ Before when using Aura on Linux, all the native windowing system code (X11) was 
 
 Worth to mention also that when Aura is used, there's no need for graphics toolkits, such as GTK+, EFL etc.
 
+<a name="running"/>
 ### Running path
 
+<a name="initialization"/>
 #### Initialization
 
 TODO: single process and multi-process using IPC
