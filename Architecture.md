@@ -1,4 +1,4 @@
-* [Overview](#overview)
+* [Architectural Overview](#overview)
   * [Chromium Ozone](#ozone)
   * [Multi-process architecture](#multiprocess)
 * [Rendering and Drawing](#drawing)
@@ -7,7 +7,7 @@
   * [Initialization](#initialization)
 
 <a name="overview"/>
-### Overview
+### Architectural Overview
 
 TODO(vignatti): draw diagrams to show the architecture overview.
 
@@ -23,7 +23,7 @@ Worth to mention also that when Aura is used, there's no need for graphics toolk
 <a name="multiprocess"/>
 #### Multi-process architecture
 
-TODO(kalyan): talk about multi-processed nature of Chromium and how oz-wl deals with it specially regarding Wayland's wl_surface that is not able to be shared among process and decision of not using the mini Wayland compositor approach to solve it.
+TODO(kalyan): talk about [multi-processed nature of Chromium](http://www.chromium.org/developers/design-documents/multi-process-architecture) and how oz-wl deals with it specially regarding Wayland's wl_surface that is not able to be shared among process and decision of not using the mini Wayland compositor approach to solve it.
 
 <a name="drawing"/>
 ### Rendering and Drawing
