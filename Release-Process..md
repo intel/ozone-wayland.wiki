@@ -20,7 +20,7 @@ We will do a release every six weeks. Theoretically, this is to make a release e
   </tr>
   <tr>
     <td>33</td>
-    <td>Dec 19th, 2013</td>
+    <td>Dec 19th</td>
     <td>
       <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
       <div style="height:100%;width:100%">
@@ -39,7 +39,7 @@ We will do a release every six weeks. Theoretically, this is to make a release e
   </tr>
   <tr>
     <td>34</td>
-    <td>Feb 20th, 2014</td>
+    <td>Feb 20th</td>
     <td>
       <a href="https://github.com/01org/ozone-wayland/issues?milestone=2&state=open">
       <div style="height:100%;width:100%">
@@ -50,72 +50,72 @@ We will do a release every six weeks. Theoretically, this is to make a release e
   </tr>
 
   <tr>
-    <td>33</td>
-    <td>Dec 19th, 2013</td>
+    <td>35</td>
+    <td>April 3st</td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
+      <a href="https://github.com/01org/ozone-wayland/issues?milestone=3&state=open">
       <div style="height:100%;width:100%">
-        Santa
+        Easter
       </div>
       </a>
     </td>
   </tr>
 
   <tr>
-    <td>33</td>
-    <td>Dec 19th, 2013</td>
+    <td>36</td>
+    <td>May 15th</td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
+      <a href="https://github.com/01org/ozone-wayland/issues?milestone=4&state=open">
       <div style="height:100%;width:100%">
-        Santa
+        Spring
       </div>
       </a>
     </td>
   </tr>
 
   <tr>
-    <td>33</td>
-    <td>Dec 19th, 2013</td>
+    <td>37</td>
+    <td>Jun 26rd</td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
+      <a href="https://github.com/01org/ozone-wayland/issues?milestone=5&state=open">
       <div style="height:100%;width:100%">
-        Santa
+        Summer
       </div>
       </a>
     </td>
   </tr>
 
   <tr>
-    <td>33</td>
-    <td>Dec 19th, 2013</td>
+    <td>38</td>
+    <td>Aug 21th</td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
+      <a href="https://github.com/01org/ozone-wayland/issues?milestone=6&state=open">
       <div style="height:100%;width:100%">
-        Santa
+        Harvest
       </div>
       </a>
     </td>
   </tr>
 
   <tr>
-    <td>33</td>
-    <td>Dec 19th, 2013</td>
+    <td>39</td>
+    <td>Oct 2nd</td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
+      <a href="https://github.com/01org/ozone-wayland/issues?milestone=7&state=open">
       <div style="height:100%;width:100%">
-        Santa
+        Autumn
       </div>
       </a>
     </td>
   </tr>
 
   <tr>
-    <td>33</td>
-    <td>Dec 19th, 2013</td>
+    <td>40</td>
+    <td>Nov 13th</td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
+      <a href="https://github.com/01org/ozone-wayland/issues?milestone=8&state=open">
       <div style="height:100%;width:100%">
-        Santa
+        Thanks Giving
       </div>
       </a>
     </td>
