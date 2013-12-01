@@ -120,27 +120,7 @@ We will do a release every six weeks. Theoretically, this is to make a release e
       </a>
     </td>
   </tr>
-
-  <tr>
-    <td>33</td>
-    <td>Dec 19th, 2013</td>
-    <td>
-      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
-      <div style="height:100%;width:100%">
-        Santa
-      </div>
-      </a>
-    </td>
-  </tr>
 </table>
-Release Date(Thursday of the week)  MileStone
-34	Feb   20th, 2014            Valentine
-35	April 3st, 2014             Easter
-36	May   15th, 2014            Spring
-37	Jun   26rd, 2014            Summer
-38	Aug   21th, 2014            Harvest
-39	Oct   2nd, 2014             Autumn
-40	Nov   13th, 2014            ThanksGiving
 
 <a name="header22"/>
 ## Source Release
