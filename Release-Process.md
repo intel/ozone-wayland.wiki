@@ -153,9 +153,8 @@ One need to follow these steps for rolling a new release:
 2. Test for any regressions.
 3. If any additional changes needed from Ozone-Wayland side, push the changes to release and master branch.
    Any changes needed from chromium side, add them to patches and push them to **release branch** only.
-4. Tag the Release branch using:
-   git tag -a v33.0.1713.0 -m 'Chromium Wayland Browser version 33.0.1713.0'
-   where 'v33.0.1713.0' is actually the output of the command ./chrome --version
+4. Tag the Release branch. One can do this directly in GitHub release section. For tag version provide 
+   the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'
 5. Delete Release branch.
 6. Generate binaries from source package and upload them to 01.org.
 
