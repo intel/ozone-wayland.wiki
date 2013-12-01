@@ -6,7 +6,7 @@
 
 <a name="header2"/>
 # Release 
-We will do a release every six weeks. Theoretically, this is to make a release every time Chromium makes a stable release (which is every six weeks). For now, we plan to do only major releases and no minor releases. We have a milestone attributed to every release, this can be used to follow the fixes/features in our [issue tracker](https://github.com/01org/ozone-wayland/issues?milestone=1&state=open).
+We will perform a release every six weeks. Theoretically, this is to make a release every time Chromium makes a stable release (which is every six weeks). For now, we plan to do only major releases and no minor releases. We have a milestone attributed to every release, this can be used to follow the fixes/features in our [issue tracker](https://github.com/01org/ozone-wayland/issues?milestone=1&state=open).
 
 <a name="header21"/>
 # Branch Points
@@ -139,5 +139,5 @@ Before upgrading any pre-existing release, please [*read*] (http://www.chromium.
 <a name="header23"/>
 ## Binary Release
 
-We don't intend to support any binary release. However, for developers/individuals interested in giving feedback we provide binaries for certain distributions. **Use it at your own risk**. These will be generated from the source package tagged for a particular release. The name of source and corresponding binary tarball will be the same. Binaries can be downloaded from [here](https://01.org/ozone-wayland/downloads)
+We don't intend to support any binary release. Nevertheless, we provide binaries for certain distributions for developers/individuals interested in giving feedback. **Use it at your own risk**. These will be generated from the source package tagged for a particular release. The name of source and corresponding binary tarball will be the same. Binaries can be downloaded from [here](https://01.org/ozone-wayland/downloads)
 `
