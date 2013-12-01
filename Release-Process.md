@@ -147,7 +147,7 @@ We don't intend to support any binary release. Nevertheless, we provide binaries
 ## Ozone-Wayland developers- Tagging a Release
 This section is for Project Maintainers who are responsible for doing the release.
 
-One need to follow these steps for rolling a new release:
+One need to follow these steps for tagging a new release:
 
 1. Create a Release branch from TOT and do a pre-release tag.One can do this directly in GitHub release section. For tag version provide the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'. Check **This is a pre-release** option.
 2. Test for any regressions.
@@ -155,6 +155,3 @@ One need to follow these steps for rolling a new release:
 4. Tag release. If nothing has changed from pre-release tag version, edit the pre-release and uncheck **pre-release** option. If we had pushed more changes into the release branch, tag TOT of Release branch(similar to 1 but **don't** select **pre-release** option).
 5. Delete Release branch and any pre-release tags.
 6. Generate binaries from source package and upload them to 01.org.
-
-
-`
