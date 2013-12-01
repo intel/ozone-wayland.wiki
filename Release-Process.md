@@ -3,7 +3,7 @@
   * [Branch Points](#header21)
   * [Source Release](#header22)
   * [Binary Release](#header23)
-  * [Ozone-Wayland developers- Doing a Release](#header24)
+  * [Ozone-Wayland developers- Tagging a Release](#header24)
 
 <a name="header2"/>
 # Release 
@@ -144,5 +144,7 @@ Before upgrading any pre-existing release, please [*read*] (http://www.chromium.
 We don't intend to support any binary release. Nevertheless, we provide binaries for certain distributions for developers/individuals interested in giving feedback. **Use it at your own risk**. These will be generated from the source package tagged for a particular release. The name of source and corresponding binary tarball will be the same. Binaries can be downloaded from [here](https://01.org/ozone-wayland/downloads)
 
 <a name="header24"/>
-## Ozone-Wayland developers- Doing a Release
+## Ozone-Wayland developers- Tagging a Release
+
+This section is for Project Maintainers who are responsible for doing the release.
 `
