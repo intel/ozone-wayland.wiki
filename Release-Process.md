@@ -1,6 +1,6 @@
 ##### Table of Contents  
 * [Release] (#header2)
-  * [Branch Points](#header21)
+  * [Branch Points](#branchpoint)
   * [Source Release](#header22)
   * [Binary Release](#header23)
   * [Ozone-Wayland developers- Tagging a Release](#header24)
@@ -9,7 +9,7 @@
 # Release 
 We will perform a release every six weeks. Theoretically, this is to make a release every time Chromium makes a stable release (which is every six weeks). For now, we plan to do only major releases and no minor releases. We have a milestone attributed to every release, this can be used to follow the fixes/features in our [issue tracker](https://github.com/01org/ozone-wayland/issues?milestone=1&state=open).
 
-<a name="header21"/>
+<a name="branchpoint"/>
 # Branch Points
 
 2013
