@@ -129,10 +129,11 @@ We do a pre-release tag on the above-mentioned dates. The pre-release will be do
 
 Every release has notes containing the following information:
  
-1. Release and milestone information. 
-2. Bugs fixed in release. 
-3. New features supported. 
-4. Contributor names. 
+1. Release and milestone information.
+2. Supported Mesa and Wayland version. 
+3. Bugs fixed in release. 
+4. New features supported. 
+5. Contributor names. 
 
 Before upgrading any pre-existing release, please [*read*] (http://www.chromium.org/getting-involved/dev-channel#TOC-What-should-I-do-before-I-change-my-channel-) this.
 
