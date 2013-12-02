@@ -146,6 +146,7 @@ We don't intend to support any binary release. Nevertheless, we provide binaries
 <a name="taggingrelease"/>
 ## Ozone-Wayland developers- Tagging a Release
 This section is for Project Maintainers who are responsible for doing the release.
+
 TODO: Add instructions to tag/pre-release tag using command line.
 
 A good starting point is to read GitHub documentation related to making [releases](https://help.github.com/categories/85/articles)
