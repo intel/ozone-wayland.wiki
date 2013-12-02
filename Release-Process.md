@@ -151,7 +151,7 @@ One need to follow these steps for tagging a new release:
 
 TODO: Add instructions to tag/pre-release tag using command line.
 
-Please read GitHub documentation related to [releases](https://help.github.com/categories/85/articles)
+A good starting point is to read GitHub documentation related to making [releases](https://help.github.com/categories/85/articles)
 
 1. Create a release branch from tip of **master** branch and do a pre-release tag. One can do this directly in GitHub release section. For tag version provide the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'. Check **This is a pre-release** option.
 2. Test for any regressions.
