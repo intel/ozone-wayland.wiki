@@ -148,6 +148,7 @@ We don't intend to support any binary release. Nevertheless, we provide binaries
 This section is for Project Maintainers who are responsible for doing the release.
 
 One need to follow these steps for tagging a new release:
+
 TODO: Add instructions to tag/pre-release tag using command line.
 
 1. Create a Release branch from TOT and do a pre-release tag.One can do this directly in GitHub release section. For tag version provide the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'. Check **This is a pre-release** option.
