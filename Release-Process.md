@@ -153,5 +153,5 @@ One need to follow these steps for tagging a new release:
 2. Test for any regressions.
 3. If any additional changes needed from the Ozone - Wayland side, push the changes to release and master branch. Any changes needed from chromium side, add them into patches and push them to **release branch** only.
 4. Tag release. If nothing has changed from pre-release tag version, edit the pre-release and uncheck **pre-release** option. If we had pushed more changes into the release branch, tag TOT of Release branch(similar to 1 but **don't** select **pre-release** option).
-5. Delete Release branch and any pre-release tags.
+5. Delete any pre-release tags.
 6. Generate binaries from source package and upload them to 01.org.
