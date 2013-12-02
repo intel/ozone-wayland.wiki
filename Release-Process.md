@@ -126,7 +126,7 @@ We will perform a release every six weeks. Theoretically, this is to make a rele
 <a name="sourcerelease"/>
 ## Source Release
 
-We do a pre-release tag on the above-mentioned dates. The pre-release will be done with tip of the tree on that given day. Next, few days will be more of a testing period and ensuring a stable release. At this point, stable means an at-least to be able to launch the browser and no new regressions. Once ready, we tag the release. The release tag may happen with same commit as pre-release tag or another depending on any issues found during testing phase. One should be able to download the source code tar ball from [release section] (https://github.com/01org/ozone-wayland/releases).
+We do a pre-release tag on the above-mentioned dates. The pre-release will be done with tip of the **master** on that given day. Next, few days will be more of a testing period and ensuring a stable release. At this point, stable means an at-least to be able to launch the browser and no new regressions. Once ready, we tag the release. The release tag may happen with same commit as pre-release tag or another depending on any issues found during testing phase. One should be able to download the source code tar ball from [release section] (https://github.com/01org/ozone-wayland/releases).
 
 Every release has notes containing the following information:
  
