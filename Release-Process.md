@@ -136,7 +136,7 @@ Every release has notes containing the following information:
 4. New features supported. 
 5. Contributor names. 
 
-Before upgrading any pre-existing release, please [*read*] (http://www.chromium.org/getting-involved/dev-channel#TOC-What-should-I-do-before-I-change-my-channel-) this.
+Before upgrading any existing release, please [*read*] (http://www.chromium.org/getting-involved/dev-channel#TOC-What-should-I-do-before-I-change-my-channel-) this.
 
 <a name="binaryrelease"/>
 ## Binary Release
