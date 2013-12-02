@@ -9,6 +9,8 @@
 # Release 
 We will perform a release every six weeks. Theoretically, this is to make a release every time Chromium makes a stable release (which is every six weeks). For now, we plan to do only major releases and no minor releases(Unless really needed). We have a milestone attributed to every release, this can be used to follow the fixes/features in our [issue tracker](https://github.com/01org/ozone-wayland/issues?milestone=1&state=open).
 
+At this given point, we plan to only have one channel (stable) unlike chromium which has four channels(canary, dev, beta, stable) and crosswalk three (canary, beta, stable).
+
 <a name="branchpoint"/>
 # Branch Points
 
