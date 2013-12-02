@@ -119,7 +119,7 @@ information about release channels [here](http://www.chromium.org/getting-involv
     <td>
       <a href="https://github.com/01org/ozone-wayland/issues?milestone=8&state=open">
       <div style="height:100%;width:100%">
-        Thanks Giving
+        ThanksGiving
       </div>
       </a>
     </td>
