@@ -1,6 +1,6 @@
 ##### Table of Contents  
 * [Release] (#header2)
-  * [Branch Points](#branchpoint)
+  * [Schedule](#schedule)
   * [Source Release](#sourcerelease)
   * [Binary Release](#binaryrelease)
   * [Ozone-Wayland developers- Tagging a Release](#taggingrelease)
@@ -12,8 +12,8 @@ We will perform a release every six weeks. Theoretically, this is to make a rele
 At this given point, we plan to only have one channel (stable). You can read more 
 information about release channels [here](http://www.chromium.org/getting-involved/dev-channel)
 
-<a name="branchpoint"/>
-# Branch Points
+<a name="schedule"/>
+# Schedule
 
 2013
 <table>
