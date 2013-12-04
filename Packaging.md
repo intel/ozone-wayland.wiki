@@ -18,4 +18,11 @@ Check [here](https://github.com/01org/ozone-wayland/wiki/Release-Process)
 
 * Google releases a new Chromium stable release for Linux, let's say 32.0.1234.56. I, as a packager, download it and prepare to package it for my distro. What other steps do I need to add to my workflow to have Wayland support?
 
-Check the right release from [here](https://github.com/01org/ozone-wayland/releases)(Ensure the version no is same). Follow instructions from our [HowTo Section](https://github.com/01org/ozone-wayland#howto) and build Chromium.
+Required steps:
+
+1. Unzip chromium package. Lets assume the directory is ~/chromium-release.
+2. Download right Ozone-Wayland release from [here](https://github.com/01org/ozone-wayland/releases)(Ensure the version no is same). 
+3. Unzip Ozone-Wayland and copy files to chromium-release/src
+4. cd ~/chromium-release and run ./src/ozone/patches/patch-chromium.sh
+5. export GYP_DEFINES='use_ash=0 use_aura=1 chromeos=0 use_ozone=1'
+6. cd src and ninja -C out/Release -j16 chrome
