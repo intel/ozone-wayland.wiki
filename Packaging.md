@@ -32,4 +32,5 @@ Let's assume the working directory as chromium-release.
 
 
 * Chromium project releases a new Chromium stable release for Linux, let's say 32.0.1234.56. I, as a packager, download it and prepare to package it for my distro. What other steps do I need to add to my workflow to have Wayland support?
+
 TODO
