@@ -144,7 +144,7 @@ Before upgrading any existing release, please [*read*] (http://www.chromium.org/
 <a name="binaryrelease"/>
 ## Binary Release
 
-We don't intend to support any binary release. Nevertheless, we provide binaries for certain distributions for developers/individuals interested in giving feedback. **Use it at your own risk**. These will be generated from the source package tagged for a particular release. The name of source and corresponding binary tarball will be the same. Binaries can be downloaded from [here](https://01.org/ozone-wayland/downloads)
+As stated earlier, we don't intend to provide any binary release. Nevertheless, one can find Chromium-Wayland binaries for certain distributions here. The main aim with this is for getting feedback from individuals. **Use it at your own risk**. These will be generated from the source package tagged for a particular release. The name of source and corresponding binary tarball will be the same. Binaries can be downloaded from [here](https://01.org/ozone-wayland/downloads)
 
 <a name="taggingrelease"/>
 ## Ozone-Wayland developers- Tagging a Release
