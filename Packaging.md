@@ -19,6 +19,7 @@ Check [here](https://github.com/01org/ozone-wayland/wiki/Release-Process)
 * Chromium project releases a new Chromium stable release for Linux, let's say 32.0.1234.56. I, as a packager, use the release branch and prepare to package it for my distro. What other steps do I need to add to my workflow to have Wayland support?
 
 Required steps:
+
 Let's assume the working directory as chromium-release.
 1. Download right Ozone-Wayland release from [here](https://github.com/01org/ozone-wayland/releases)(Ensure the version no is same). 
 2. Unzip Ozone-Wayland and copy files to chromium-release/src. 
