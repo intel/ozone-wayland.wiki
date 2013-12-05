@@ -21,6 +21,7 @@ Check [here](https://github.com/01org/ozone-wayland/wiki/Release-Process)
 Required steps:
 
 Let's assume the working directory as chromium-release.
+
 1. Download right Ozone-Wayland release from [here](https://github.com/01org/ozone-wayland/releases)(Ensure the version no is same). 
 2. Unzip Ozone-Wayland and copy files to chromium-release/src. 
 3. cd ~/chromium-release and run ./src/ozone/patches/patch-chromium.sh
