@@ -160,5 +160,5 @@ One need to follow these steps for tagging a new release:
 2. Test for any regressions.
 3. If any additional changes needed from the Ozone - Wayland side, push the changes to release and master branch. Any changes needed from chromium side, add them into patches and push them to **release branch** only.
 4. Tag release. If nothing has changed from pre-release tag version, edit the pre-release tag and uncheck **pre-release** option. If we had pushed more changes into the release branch, tag tip of **release branch**(similar to 1 but **don't** select **pre-release** option).
-5. Delete any pre-release tags. Delete any release branch older than three release cycles.
+5. Delete any pre-release tags. 
 6. Generate binaries from source package and upload them to 01.org. There's [a simple hack](https://github.com/01org/ozone-wayland/blob/master/tools/export-chromium-browser-binary.txt) for preparing the binary, where it shows how to create a tarball from the build directory that excludes a few files.
