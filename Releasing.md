@@ -156,7 +156,13 @@ A good starting point is to read GitHub documentation related to making [release
 
 One need to follow these steps for tagging a new release:
 
-1. Create a release branch from tip of **master** branch and do a pre-release tag. One can do this directly in GitHub release section. For tag version provide the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'. Check **This is a pre-release** option.
+1. Cr[etrunko@localhost src]$ tsocks git svn fetch svn_$BRANCH
+Rebuilding .git/svn/refs/remotes/origin/1809/.rev_map.4ff67af0-8c30-449e-8e8b-ad334ec8d88c ...
+r247399 = 7356360ed5cf7926ea387f51813469f7e6a896f5
+r247401 = 75989b2356b325c66af99ed49438fde4f6c1acfd
+r247640 = de7c7c58f1fb9dcd4b706d4f578c41c7f50f7a06
+r247643 = f9d72a2c6700e0e4a4fb7d17ca5b9203f5500bcd
+eate a release branch from tip of **master** branch and do a pre-release tag. One can do this directly in GitHub release section. For tag version provide the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'. Check **This is a pre-release** option.
 2. Test for any regressions.
 3. If any additional changes needed from the Ozone - Wayland side, push the changes to release and master branch. Any changes needed from chromium side, add them into patches and push them to **release branch** only.
 4. Tag release. If nothing has changed from pre-release tag version, edit the pre-release tag and uncheck **pre-release** option. If we had pushed more changes into the release branch, tag tip of **release branch**(similar to 1 but **don't** select **pre-release** option).
@@ -172,53 +178,26 @@ Edit your .gclient and set:
 
 Note: When working with Ozone-Wayland Master, we need managed to be True but with Release branch it needs to be False.
 
-``
-cd ~git/chromium (Your top level directory).
-``
 
-``
+<pre>
+cd ~git/chromium # (Your top level directory).
 gclient sync --with_branch_heads
-``
-
-``
 cd src/
-``
 
-``
 BRANCH=1809 # Branch number of the release. One can find this information as part of release notes.
-``
-``
 git config --replace-all svn-remote.svn_$BRANCH.url http://src.chromium.org/chrome
-``
-``
 git config --replace-all svn-remote.svn_$BRANCH.rewriteRoot "svn://svn.chromium.org/chrome"
-``
-``
 git config --replace-all svn-remote.svn_$BRANCH.rewriteUUID "0039d316-1c4b-4281-b951-d872f2087c98"
-``
-``
 git config --replace-all svn-remote.svn_$BRANCH.fetch branches/$BRANCH/src:refs/remotes/origin/$BRANCH
-``
-``
 echo "ref: refs/remotes/branch-heads/$BRANCH" > .git/refs/remotes/origin/$BRANCH
-``
-``
+git svn fetch svn_$BRANCH
+
 git checkout -b branch_$BRANCH origin/$BRANCH # Checkout Release branch.
-``
-``
 git config branch.branch_$BRANCH.merge refs/heads/$BRANCH # Make git-cl happy.
-``
-``
 git config branch.branch_$BRANCH.remote branch-heads
-``
 
-``
-cd .. (cd to top level directory)
-``
+cd .. # (cd to top level directory)
 
-``
 gclient sync # Checkout all submodules at their branch DEPS revisions.
-``
-``
 ./src/ozone/patches/patch-chromium.sh # Apply Ozone-Wayland specific patches.
-``
+</pre>
