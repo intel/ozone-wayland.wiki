@@ -215,6 +215,7 @@ git config branch.branch_$BRANCH.remote branch-heads
 ``
 cd .. (cd to top level directory)
 ``
+
 ``
 gclient sync # Checkout all submodules at their branch DEPS revisions.
 ``
