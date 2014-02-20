@@ -187,35 +187,36 @@ cd src/
 ``
 BRANCH=1809 # Branch number of the release. One can find this information as part of release notes.
 ``
-
 ``
-git config --replace-all svn-remote.svn_$BRANCH.url svn://svn.chromium.org/chrome
+git config --replace-all svn-remote.svn_$BRANCH.url http://src.chromium.org/chrome
 ``
-
+``
+git config --replace-all svn-remote.svn_$BRANCH.rewriteRoot "svn://svn.chromium.org/chrome"
+``
+``
+git config --replace-all svn-remote.svn_$BRANCH.rewriteUUID "0039d316-1c4b-4281-b951-d872f2087c98"
+``
 ``
 git config --replace-all svn-remote.svn_$BRANCH.fetch branches/$BRANCH/src:refs/remotes/origin/$BRANCH
 ``
-
+``
+echo "ref: refs/remotes/branch-heads/$BRANCH" > .git/refs/remotes/origin/$BRANCH
+``
 ``
 git checkout -b branch_$BRANCH origin/$BRANCH # Checkout Release branch.
 ``
-
 ``
 git config branch.branch_$BRANCH.merge refs/heads/$BRANCH # Make git-cl happy.
 ``
-
 ``
 git config branch.branch_$BRANCH.remote branch-heads
 ``
-
 ``
 cd .. (cd to top level directory)
 ``
-
 ``
 gclient sync # Checkout all submodules at their branch DEPS revisions.
 ``
-
 ``
 ./src/ozone/patches/patch-chromium.sh # Apply Ozone-Wayland specific patches.
 ``
