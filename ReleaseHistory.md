@@ -11,32 +11,32 @@
   <tr>
     <td>Beta</td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&page=1&state=closed">
+      <a href="https://github.com/01org/ozone-wayland/issues?milestone=2&page=1&state=closed">
       <div style="height:100%;width:100%">
-        Santa
+        Valentine
       </div>
       </a>
     </td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/releases/tag/32.0.1700.69">
+      <a href="https://github.com/01org/ozone-wayland/releases/tag/34.0.1809.2">
       <div style="height:100%;width:100%">
-        32.0.1700.69
+        34.0.1809.2
       </div>
       </a>
     </td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/releases/tag/32.0.1700.69">
+      <a href="https://github.com/01org/ozone-wayland/releases/tag/34.0.1809.2">
       <div style="height:100%;width:100%">
-        32.0.1700.69
+        34.0.1809.2
       </div>
       </a>
     </td>
+    <td>20/02/2014</td>
     <td>27/12/2013</td>
-    <td>19/12/2013</td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/commits/Milestone-Santa">
+      <a href="https://github.com/01org/ozone-wayland/commits/Milestone-Valentine">
       <div style="height:100%;width:100%">
-        Milestone-Santa
+        Milestone-Valentine
       </div>
       </a>
     </td>
