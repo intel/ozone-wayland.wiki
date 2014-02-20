@@ -11,7 +11,7 @@ Ozone-Wayland project doesn't intend to constantly build releases of Chromium Wa
 <a name="header11"/>
 ## Ozone-Wayland release
 
-Check [here](https://github.com/01org/ozone-wayland/wiki/Release-Process)
+Check [here](https://github.com/01org/ozone-wayland/wiki/Releasing)
 
 <a name="header12"/>
 ## FAQ
