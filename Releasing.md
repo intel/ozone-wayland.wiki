@@ -156,13 +156,13 @@ A good starting point is to read GitHub documentation related to making [release
 
 One need to follow these steps for tagging a new release:
 
-1. Cr[etrunko@localhost src]$ tsocks git svn fetch svn_$BRANCH
-Rebuilding .git/svn/refs/remotes/origin/1809/.rev_map.4ff67af0-8c30-449e-8e8b-ad334ec8d88c ...
-r247399 = 7356360ed5cf7926ea387f51813469f7e6a896f5
-r247401 = 75989b2356b325c66af99ed49438fde4f6c1acfd
-r247640 = de7c7c58f1fb9dcd4b706d4f578c41c7f50f7a06
-r247643 = f9d72a2c6700e0e4a4fb7d17ca5b9203f5500bcd
-eate a release branch from tip of **master** branch and do a pre-release tag. One can do this directly in GitHub release section. For tag version provide the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'. Check **This is a pre-release** option.
+TODO: Add instructions to tag/pre-release tag using command line.
+
+A good starting point is to read GitHub documentation related to making releases
+
+One need to follow these steps for tagging a new release:
+
+    Create a release branch from tip of **master** branch and do a pre-release tag. One can do this directly in GitHub release section. For tag version provide the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'. Check **This is a pre-release** option.
 2. Test for any regressions.
 3. If any additional changes needed from the Ozone - Wayland side, push the changes to release and master branch. Any changes needed from chromium side, add them into patches and push them to **release branch** only.
 4. Tag release. If nothing has changed from pre-release tag version, edit the pre-release tag and uncheck **pre-release** option. If we had pushed more changes into the release branch, tag tip of **release branch**(similar to 1 but **don't** select **pre-release** option).
