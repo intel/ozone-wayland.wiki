@@ -211,6 +211,7 @@ git config branch.branch_$BRANCH.merge refs/heads/$BRANCH # Make git-cl happy.
 ``
 git config branch.branch_$BRANCH.remote branch-heads
 ``
+
 ``
 cd .. (cd to top level directory)
 ``
