@@ -162,7 +162,7 @@ A good starting point is to read GitHub documentation related to making releases
 
 One need to follow these steps for tagging a new release:
 
-    Create a release branch from tip of **master** branch and do a pre-release tag. One can do this directly in GitHub release section. For tag version provide the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'. Check **This is a pre-release** option.
+1. Create a release branch from tip of **master** branch and do a pre-release tag. One can do this directly in GitHub release section. For tag version provide the output of the command ./chrome --version. For release title provide 'Chromium Wayland Browser + tag version'. Check **This is a pre-release** option.
 2. Test for any regressions.
 3. If any additional changes needed from the Ozone - Wayland side, push the changes to release and master branch. Any changes needed from chromium side, add them into patches and push them to **release branch** only.
 4. Tag release. If nothing has changed from pre-release tag version, edit the pre-release tag and uncheck **pre-release** option. If we had pushed more changes into the release branch, tag tip of **release branch**(similar to 1 but **don't** select **pre-release** option).
