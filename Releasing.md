@@ -4,6 +4,7 @@
   * [Source Release](#sourcerelease)
   * [Binary Release](#binaryrelease)
   * [Ozone-Wayland developers- Tagging a Release](#taggingrelease)
+  * [Working with Ozone-Wayland Release branch](#releasebranch)
 
 <a name="release"/>
 # Release 
@@ -161,3 +162,60 @@ One need to follow these steps for tagging a new release:
 4. Tag release. If nothing has changed from pre-release tag version, edit the pre-release tag and uncheck **pre-release** option. If we had pushed more changes into the release branch, tag tip of **release branch**(similar to 1 but **don't** select **pre-release** option).
 5. Delete any pre-release tags. 
 6. Generate binaries from source package and upload them to 01.org. There's [a simple hack](https://github.com/01org/ozone-wayland/blob/master/tools/export-chromium-browser-binary.txt) for preparing the binary, where it shows how to create a tarball from the build directory that excludes a few files.
+
+<a name="releasebranch"/>
+## Working with Ozone-Wayland Release branch
+These instructions assume Ozone-Wayland environment has already been setup.
+
+Edit your .gclient and set:
+  "managed": False,
+
+Note: When working with Ozone-Wayland Master, we need managed to be True but with Release branch it needs to be False.
+
+``
+cd ~git/chromium (Your top level directory).
+``
+
+``
+gclient sync --with_branch_heads
+``
+
+``
+cd src/
+``
+
+``
+BRANCH=1809 # Branch number of the release. One can find this information as part of release notes.
+``
+
+``
+git config --replace-all svn-remote.svn_$BRANCH.url svn://svn.chromium.org/chrome
+``
+
+``
+git config --replace-all svn-remote.svn_$BRANCH.fetch branches/$BRANCH/src:refs/remotes/origin/$BRANCH
+``
+
+``
+git checkout -b branch_$BRANCH origin/$BRANCH # Checkout Release branch.
+``
+
+``
+git config branch.branch_$BRANCH.merge refs/heads/$BRANCH # Make git-cl happy.
+``
+
+``
+git config branch.branch_$BRANCH.remote branch-heads
+``
+
+``
+cd .. (cd to top level directory)
+``
+
+``
+gclient sync # Checkout all submodules at their branch DEPS revisions.
+``
+
+``
+./src/ozone/patches/patch-chromium.sh # Apply Ozone-Wayland specific patches.
+``
