@@ -8,11 +8,11 @@ Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded
 
 <table>
   <tr>
-    <td>Target</td>
-    <td>Static Build</td>
-    <td>Shared Build</td>
-    <td>Embedded Build</td>
-    <td>Shared Embedded Build</td>
+    <td><b>Target</b></td>
+    <td><b>Static Build</b></td>
+    <td><b>Shared Build</b></td>
+    <td><b>Embedded Build</b></td>
+    <td><b>Shared Embedded Build</b></td>
   </tr>
   <tr>
     <td>chrome</td>
