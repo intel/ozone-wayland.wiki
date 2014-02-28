@@ -1,11 +1,97 @@
-Using `GYP_DEFINES='component=static_library use_aura=1 use_ozone=1'` the following targets work:
-* `chrome`
-* `chrome_app_list_unittests`
-* `content_shell`
-* `views_examples_with_content_exe`
+**GYP_DEFINES**:
+<pre>
+Static Build: 'component=static_library use_aura=1 use_ozone=1'
+Shared Build: 'component=shared_library use_aura=1 use_ozone=1'
+Embedded Build: 'component=static_library use_aura=1 use_ozone=1 embedded=1'
+Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded=1'
+</pre>
 
-do *not* work:
-* `gpu_unittests` (linking issues, https://github.com/01org/ozone-wayland/issues/204)
-* `interactive_ui_tests` (need to port [GlobalCommandsApiTest](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/extensions/extension_commands_global_registry_apitest.cc&q=SendNativeKeyEventToXDisplay&sq=package:chromium&l=36) to Ozone)
-* `views_examples_exe` (linking issues, https://github.com/01org/ozone-wayland/issues/204)
-* `views_unittests` (linking issues, https://github.com/01org/ozone-wayland/issues/204)
+<table>
+  <tr>
+    <td>Target</td>
+    <td>Static Build</td>
+    <td>Shared Build</td>
+    <td>Embedded Build</td>
+    <td>Shared Embedded Build</td>
+  </tr>
+  <tr>
+    <td>chrome</td>
+    <td>Compiles and Links</td>
+    <td>Compiles. Doesn't Link</td>
+    <td>Not supported</td>
+    <td>Not supported</td>
+  </tr>
+  <tr>
+    <td>chrome_app_list_unittests</td>
+    <td>Compiles and Links</td>
+    <td>Compiles. Doesn't Link</td>
+    <td>Not supported</td>
+    <td>Not supported</td>
+  </tr>
+  <tr>
+    <td>content shell</td>
+    <td>Compiles and Links</td>
+    <td>Compiles and Links</td>
+    <td>Compiles and Links</td>
+    <td>Compiles and Links</td>
+  </tr>
+  <tr>
+    <td>views_examples_with_content_exe</td>
+    <td>Compiles and Links</td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+  </tr>
+  <tr>
+    <td>gpu_unittests</td>
+    <td>
+      <a href="https://github.com/01org/ozone-wayland/issues/204">
+      <div style="height:100%;width:100%">
+        Doesn't link
+      </div>
+      </a>
+    </td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+  </tr>
+  <tr>
+    <td>interactive_ui_tests</td>
+    <td>
+      <a href="https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/extensions/extension_commands_global_registry_apitest.cc&q=SendNativeKeyEventToXDisplay&sq=package:chromium&l=36">
+      <div style="height:100%;width:100%">
+        Need to port GlobalCommandsApiTest to Ozone
+      </div>
+      </a>
+    </td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+  </tr>
+  <tr>
+    <td>views_examples_exe</td>
+    <td>
+      <a href="https://github.com/01org/ozone-wayland/issues/204">
+      <div style="height:100%;width:100%">
+        Doesn't link
+      </div>
+      </a>
+    </td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+  </tr>
+  <tr>
+    <td>views_unittests</td>
+    <td>
+      <a href="https://github.com/01org/ozone-wayland/issues/204">
+      <div style="height:100%;width:100%">
+        Doesn't link
+      </div>
+      </a>
+    </td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+  </tr>
+</table>
