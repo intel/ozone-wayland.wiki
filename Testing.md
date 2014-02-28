@@ -99,6 +99,7 @@ Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded
   <tr>
     <td>views_examples_exe</td>
     <td>
+      Compiles.
       <a href="https://github.com/01org/ozone-wayland/issues/204">
       <div style="height:100%;width:100%">
         Doesn't link
@@ -112,6 +113,7 @@ Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded
   <tr>
     <td>views_unittests</td>
     <td>
+      Compiles.
       <a href="https://github.com/01org/ozone-wayland/issues/204">
       <div style="height:100%;width:100%">
         Doesn't link
