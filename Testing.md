@@ -74,7 +74,7 @@ Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded
     <td>content_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
-    <td>Compiles, Links but unable to run tests.</td>
+    <td>Compiles, Links, 205 tests crash out of 2011.</td>
     <td>Need to check.</td>
   </tr>
   <tr>
