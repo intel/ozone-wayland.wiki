@@ -92,6 +92,13 @@ Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded
     <td>Need to check.</td>
   </tr>
   <tr>
+    <td>device_unittests</td>
+    <td>Need to check.</td>
+    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
+    <td>Need to check.</td>
+  </tr>
+  <tr>
     <td>views_examples_with_content_exe</td>
     <td>Compiles and Links</td>
     <td>Need to check.</td>
