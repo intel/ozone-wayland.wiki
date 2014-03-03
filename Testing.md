@@ -2,8 +2,8 @@
 <pre>
 Static Build: 'component=static_library use_aura=1 use_ozone=1'
 Shared Build: 'component=shared_library use_aura=1 use_ozone=1'
-Embedded Build: 'component=static_library use_aura=1 use_ozone=1 embedded=1'
-Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded=1'
+Embedded Build: 'component=static_library embedded=1'
+Shared Embedded Build: 'component=shared_library embedded=1'
 </pre>
 
 <table>
