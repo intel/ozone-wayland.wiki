@@ -53,14 +53,7 @@ Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded
     <td>compositor_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
-    <td>
-      Compiles.
-      <a href="https://github.com/01org/ozone-wayland/issues/204">
-      <div style="height:100%;width:100%">
-        Doesn't link
-      </div>
-      </a>
-    </td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
   </tr>
   <tr>
