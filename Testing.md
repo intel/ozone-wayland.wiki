@@ -109,8 +109,8 @@ Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded
     <td>views_examples_with_content_exe</td>
     <td>Compiles and Links</td>
     <td>Need to check.</td>
-    <td>Need to check.</td>
-    <td>Need to check.</td>
+    <td>Not supported.</td>
+    <td>Not supported.</td>
   </tr>
   <tr>
     <td>gpu_unittests</td>
