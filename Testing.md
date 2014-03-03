@@ -26,7 +26,14 @@ Shared Embedded Build: 'component=shared_library embedded=1'
       </div>
       </a>
     </td>
-    <td>Need to check.</td>
+    <td>
+      Compiles and Links.
+      <a href="https://github.com/01org/ozone-wayland/issues/212">
+      <div style="height:100%;width:100%">
+        All tests crash.
+      </div>
+      </a>
+    </td>
   </tr>
   <tr>
     <td>base_unittests</td>
