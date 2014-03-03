@@ -136,8 +136,8 @@ Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded
       </a>
     </td>
     <td>Need to check.</td>
-    <td>Need to check.</td>
-    <td>Need to check.</td>
+    <td>Not supported.</td>
+    <td>Not supported.</td>
   </tr>
   <tr>
     <td>ipc_tests</td>
