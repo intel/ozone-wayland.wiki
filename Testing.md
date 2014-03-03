@@ -19,7 +19,7 @@ Shared Embedded Build: 'component=shared_library use_aura=1 use_ozone=1 embedded
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>
-      Compiles and links.
+      Compiles and Links.
       <a href="https://github.com/01org/ozone-wayland/issues/212">
       <div style="height:100%;width:100%">
         All tests crash.
