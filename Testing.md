@@ -146,21 +146,21 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass..</td>
   </tr>
   <tr>
     <td>device_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>events_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>views_examples_with_content_exe</td>
@@ -181,7 +181,7 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     </td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>interactive_ui_tests</td>
@@ -201,10 +201,10 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
-    <td>media_tests</td>
+    <td>media_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
