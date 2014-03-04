@@ -82,14 +82,14 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links.
-      <a href="https://github.com/01org/ozone-wayland/issues/212">
+      <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36453679">
         <div style="height:100%;width:100%">
           19 tests crash.
         </div>
       </a>
     </td>
     <td>Compiles, Links.
-      <a href="https://github.com/01org/ozone-wayland/issues/212">
+      <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36453679">
         <div style="height:100%;width:100%">
           19 tests crash.
         </div>
@@ -120,13 +120,19 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links.
-      <a href="https://github.com/01org/ozone-wayland/issues/212">
+      <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36453679">
         <div style="height:100%;width:100%">
           205 tests crash.
         </div>
       </a>
     </td>
-    <td>Need to check.</td>
+    <td>Compiles, Links.
+      <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36453679">
+        <div style="height:100%;width:100%">
+          205 tests crash.
+        </div>
+      </a>
+    </td>
   </tr>
   <tr>
     <td>content shell</td>
