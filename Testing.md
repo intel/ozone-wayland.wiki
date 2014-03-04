@@ -100,8 +100,20 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>content_browsertests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
-    <td>Compiles, Links and 380 tests fail.</td>
-    <td>Compiles, Links and 380 tests fail.</td>
+    <td>Compiles, Links.
+      <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36596904">
+        <div style="height:100%;width:100%">
+          19 tests crash.
+        </div>
+      </a>
+    </td>
+    <td>Compiles, Links.
+      <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36596904">
+        <div style="height:100%;width:100%">
+          19 tests crash.
+        </div>
+      </a>
+    </td>
   </tr>
   <tr>
     <td>content_unittests</td>
