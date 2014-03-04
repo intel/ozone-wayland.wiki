@@ -100,8 +100,8 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>content_browsertests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
-    <td>Compiles, Links but unable to run tests.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and 380 tests fail.</td>
+    <td>Compiles, Links and 380 tests fail.</td>
   </tr>
   <tr>
     <td>content_unittests</td>
