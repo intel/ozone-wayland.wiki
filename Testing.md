@@ -20,7 +20,7 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>Need to check.</td>
     <td>
       Compiles and Links.
-      <a href="https://github.com/01org/ozone-wayland/issues/212">
+      <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36453679">
       <div style="height:100%;width:100%">
         All tests crash.
       </div>
@@ -28,7 +28,7 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     </td>
     <td>
       Compiles and Links.
-      <a href="https://github.com/01org/ozone-wayland/issues/212">
+      <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36453679">
       <div style="height:100%;width:100%">
         All tests crash.
       </div>
