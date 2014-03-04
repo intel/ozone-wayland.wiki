@@ -146,7 +146,7 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Compiles, Links and all tests pass..</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>device_unittests</td>
