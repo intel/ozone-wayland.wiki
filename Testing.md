@@ -208,56 +208,56 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>net_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>ppapi_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>sandbox_linux_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>sql_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>sync_unit_tests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>ui_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>url_unittests</td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>views_examples_exe</td>
