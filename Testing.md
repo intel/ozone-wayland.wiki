@@ -40,21 +40,21 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>cacheinvalidation_unittests </td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>cc_unittests </td>
     <td>Need to check.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>chrome</td>
