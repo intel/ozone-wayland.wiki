@@ -56,7 +56,7 @@ information about release channels [here](http://www.chromium.org/getting-involv
 
   <tr>
     <td>35</td>
-    <td>April 3st</td>
+    <td>March 20th</td>
     <td>
       <a href="https://github.com/01org/ozone-wayland/issues?milestone=3&state=open">
       <div style="height:100%;width:100%">
