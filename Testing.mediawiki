@@ -135,7 +135,7 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     </td>
   </tr>
   <tr>
-    <td>content shell</td>
+    <td>content_shell</td>
     <td>Compiles and Links</td>
     <td>Compiles and Links</td>
     <td>Compiles and Links</td>
