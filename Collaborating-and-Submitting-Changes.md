@@ -2,7 +2,9 @@ The information next explains how developers and owners can help each other to c
 
 ## Developers
 **Submitting pull requests**:
-  1. Start a [new issue](https://github.com/01org/ozone-wayland/issues).
+  1. Start a [new issue](https://github.com/01org/ozone-wayland/issues). Add description about the problem
+     and platform. Please do add any relevant bug link (In case your project is using Oz-WL) which has any
+     prior discussions that could help us understand the problem.
   2. [Find an OWNER](http://dev.chromium.org/developers/owners-files) and discuss whether the issue 
      is valid.
   3. Branch repository, work on solution.
