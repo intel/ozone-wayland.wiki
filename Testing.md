@@ -91,7 +91,7 @@ Shared Embedded Build: 'component=shared_library embedded=1'
   </tr>
   <tr>
     <td>content_browsertests</td>
-    <td>Need to check.</td>
+    <td>Compiles and Links.</td>
     <td>Need to check.</td>
     <td>Compiles, Links.
       <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36596904">
