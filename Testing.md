@@ -16,7 +16,7 @@ Shared Embedded Build: 'component=shared_library embedded=1'
   </tr>
   <tr>
     <td>aura_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles and Links. All tests pass.</td>
     <td>Need to check.</td>
     <td>
       Compiles and Links.
@@ -37,21 +37,21 @@ Shared Embedded Build: 'component=shared_library embedded=1'
   </tr>
   <tr>
     <td>base_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles and Links. Some test fails</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>cacheinvalidation_unittests </td>
-    <td>Need to check.</td>
+    <td>Compiles and Links. All tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>cc_unittests </td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
@@ -64,22 +64,15 @@ Shared Embedded Build: 'component=shared_library embedded=1'
     <td>Not supported</td>
   </tr>
   <tr>
-    <td>chrome_app_list_unittests</td>
-    <td>Compiles and Links</td>
-    <td>Compiles. Doesn't Link</td>
-    <td>Not supported</td>
-    <td>Not supported</td>
-  </tr>
-  <tr>
     <td>compositor_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>components_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links.
       <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36453679">
