@@ -205,77 +205,63 @@ Shared Embedded Build: 'component=shared_library embedded=1'
   </tr>
   <tr>
     <td>net_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>ppapi_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>sandbox_linux_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>sql_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>sync_unit_tests</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>ui_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>url_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles, Links and all tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>views_examples_exe</td>
-    <td>
-      Compiles.
-      <a href="https://github.com/01org/ozone-wayland/issues/204">
-      <div style="height:100%;width:100%">
-        Doesn't link
-      </div>
-      </a>
-    </td>
+    <td>Compiles, Links and tests fail.</td>
     <td>Need to check.</td>
     <td>Not supported.</td>
     <td>Not supported.</td>
   </tr>
   <tr>
     <td>views_unittests</td>
-    <td>
-      Compiles.
-      <a href="https://github.com/01org/ozone-wayland/issues/204">
-      <div style="height:100%;width:100%">
-        Doesn't link
-      </div>
-      </a>
-    </td>
+    <td>Compiles, Links and tests fail.</td>
     <td>Need to check.</td>
     <td>Not supported.</td>
     <td>Not supported.</td>
