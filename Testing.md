@@ -91,7 +91,7 @@ Shared Embedded Build: 'component=shared_library embedded=1'
   </tr>
   <tr>
     <td>content_browsertests</td>
-    <td>Compiles and Links.</td>
+    <td>Compiles and Links. Tests fail.</td>
     <td>Need to check.</td>
     <td>Compiles, Links.
       <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36596904">
@@ -110,7 +110,7 @@ Shared Embedded Build: 'component=shared_library embedded=1'
   </tr>
   <tr>
     <td>content_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles and Links. Tests fail.</td>
     <td>Need to check.</td>
     <td>Compiles, Links.
       <a href="https://github.com/01org/ozone-wayland/issues/212#issuecomment-36453679">
