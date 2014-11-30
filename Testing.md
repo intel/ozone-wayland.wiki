@@ -136,28 +136,28 @@ Shared Embedded Build: 'component=shared_library embedded=1'
   </tr>
   <tr>
     <td>crypto_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles and Links. All tests pass..</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>device_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles and Links. All tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>events_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles and Links. All tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>views_examples_with_content_exe</td>
-    <td>Compiles and Links</td>
+    <td>Compiles and Links. Drop Down Menu doesn't work.</td>
     <td>Need to check.</td>
     <td>Not supported.</td>
     <td>Not supported.</td>
@@ -191,14 +191,14 @@ Shared Embedded Build: 'component=shared_library embedded=1'
   </tr>
   <tr>
     <td>ipc_tests</td>
-    <td>Need to check.</td>
+    <td>Compiles and Links. All tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
   </tr>
   <tr>
     <td>media_unittests</td>
-    <td>Need to check.</td>
+    <td>Compiles and Links. All tests pass.</td>
     <td>Need to check.</td>
     <td>Compiles, Links and all tests pass.</td>
     <td>Compiles, Links and all tests pass.</td>
