@@ -25,7 +25,7 @@ Let's assume the working directory as chromium-release.
 1. Download right Ozone-Wayland release from [here](https://github.com/01org/ozone-wayland/releases)(Ensure the version no is same). 
 2. Unzip Ozone-Wayland and copy files to chromium-release/src. 
 3. cd ~/chromium-release and run ./src/ozone/patches/patch-chromium.sh
-4. export GYP_DEFINES='use_ash=0 use_aura=1 chromeos=0 use_ozone=1'
+4. export GYP_DEFINES='use_ash=1 use_aura=1 chromeos=0 use_ozone=1 use_xkbcommon=1' 
 5. cd src
 6. ./build/gyp_chromium
 7. ninja -C out/Release -j16 chrome
