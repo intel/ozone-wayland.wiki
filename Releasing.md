@@ -2,7 +2,6 @@
 * [Release] (#release)
   * [Schedule](#schedule)
   * [Source Release](#sourcerelease)
-  * [Binary Release](#binaryrelease)
   * [Ozone-Wayland developers- Tagging a Release](#taggingrelease)
   * [Working with Ozone-Wayland Release branch](#releasebranch)
 
@@ -141,11 +140,6 @@ Every release has notes containing the following information:
 5. Contributor names. 
 
 Before upgrading any existing release, please [*read*] (http://www.chromium.org/getting-involved/dev-channel#TOC-What-should-I-do-before-I-change-my-channel-) this.
-
-<a name="binaryrelease"/>
-## Binary Release
-
-As stated earlier, we don't intend to provide any binary release. Nevertheless, one can find Chromium-Wayland binaries for certain distributions here. The main aim with this is for getting feedback from individuals. **Use it at your own risk**. These will be generated from the source package tagged for a particular release. The name of source and corresponding binary tarball will be the same. Binaries can be downloaded from [here](https://01.org/ozone-wayland/downloads)
 
 <a name="taggingrelease"/>
 ## Ozone-Wayland developers- Tagging a Release
