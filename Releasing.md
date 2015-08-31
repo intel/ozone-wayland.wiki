@@ -125,7 +125,7 @@ information about release channels [here](http://www.chromium.org/getting-involv
     </td>
   </tr>
 </table>
-2013
+2015
 <table>
   <tr>
     <td>Release</td>
@@ -133,10 +133,10 @@ information about release channels [here](http://www.chromium.org/getting-involv
     <td>MileStone</td>
   </tr>
   <tr>
-    <td>33</td>
-    <td>Dec 19th</td>
+    <td>46</td>
+    <td>Oct 9th</td>
     <td>
-      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
+      <a href="https://github.com/01org/ozone-wayland/milestones/Razzberry-C46">
       <div style="height:100%;width:100%">
         Santa
       </div>
