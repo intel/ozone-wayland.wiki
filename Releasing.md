@@ -144,13 +144,9 @@ Before upgrading any existing release, please [*read*] (http://www.chromium.org/
 <a name="taggingrelease"/>
 ## Ozone-Wayland developers- Tagging a Release
 
-TODO: Add instructions to tag/pre-release tag using command line.
-
 A good starting point is to read GitHub documentation related to making [releases](https://help.github.com/categories/85/articles)
 
 One need to follow these steps for tagging a new release:
-
-TODO: Add instructions to tag/pre-release tag using command line.
 
 A good starting point is to read GitHub documentation related to making releases
 
