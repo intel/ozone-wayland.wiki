@@ -125,6 +125,25 @@ information about release channels [here](http://www.chromium.org/getting-involv
     </td>
   </tr>
 </table>
+2013
+<table>
+  <tr>
+    <td>Release</td>
+    <td>Date(Thursday of the week)</td>
+    <td>MileStone</td>
+  </tr>
+  <tr>
+    <td>33</td>
+    <td>Dec 19th</td>
+    <td>
+      <a href="https://github.com/01org/ozone-wayland/issues?milestone=1&state=open">
+      <div style="height:100%;width:100%">
+        Santa
+      </div>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <a name="sourcerelease"/>
 ## Source Release
