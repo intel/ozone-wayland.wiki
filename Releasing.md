@@ -138,7 +138,7 @@ information about release channels [here](http://www.chromium.org/getting-involv
     <td>
       <a href="https://github.com/01org/ozone-wayland/milestones/Razzberry-C46">
       <div style="height:100%;width:100%">
-        Santa
+        Razzberry-C46
       </div>
       </a>
     </td>
